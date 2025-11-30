@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<conversion-data>
+
+    <category name="Length">
+        <unit name="Meter" to_base="1" from_base="1" />
+        <unit name="Kilometer" to_base="1000" from_base="0.001" />
+        <unit name="Miles" to_base="1609.34" from_base="0.000621371" />
+        <unit name="Feet" to_base="0.3048" from_base="3.28084" />
+        <unit name="Inches" to_base="0.0254" from_base="39.3701" />
+    </category>
+
+    <category name="Weight">
+        <unit name="Gram" to_base="1" from_base="1" />
+        <unit name="Kilogram" to_base="1000" from_base="0.001" />
+        <unit name="Pound" to_base="453.592" from_base="0.00220462" />
+        <unit name="Ounce" to_base="28.3495" from_base="0.035274" />
+    </category>
+
+    <category name="Temperature">
+        <!-- Special handling will be needed in code for these -->
+        <unit name="Celsius" />
+        <unit name="Fahrenheit" />
+        <unit name="Kelvin" />
+    </category>
+
+    <category name="Time">
+        <unit name="Second" to_base="1" from_base="1" />
+        <unit name="Minute" to_base="60" from_base="0.0166667" />
+        <unit name="Hour" to_base="3600" from_base="0.000277778" />
+    </category>
+
+    <category name="Date">
+        <unit name="Day" to_base="1" from_base="1" />
+        <unit name="Week" to_base="7" from_base="0.142857" />
+        <unit name="Year" to_base="365.25" from_base="0.00273785" />
+        <unit name="Decade" to_base="3652.5" from_base="0.000273785" />
+        <unit name="Century" to_base="36525" from_base="0.0000273785" />
+    </category>
+
+    <category name="Digital Storage">
+        <unit name="Byte" to_base="1" from_base="1" />
+        <unit name="Kilobyte" to_base="1024" from_base="0.000976563" />
+        <unit name="Megabyte" to_base="1048576" from_base="9.5367e-7" />
+        <unit name="Gigabyte" to_base="1073741824" from_base="9.3132e-10" />
+        <unit name="Terabyte" to_base="1099511627776" from_base="9.0949e-13" />
+        <unit name="Petabyte" to_base="1125899906842624" from_base="8.8818e-16" />
+    </category>
+
+</conversion-data>
